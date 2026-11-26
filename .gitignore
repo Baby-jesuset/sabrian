@@ -4,6 +4,10 @@
 !/README.md
 !/vercel.json
 !/.gitignore
+!/package.json
+!/package-lock.json
+!/assets/
+!/scripts/
 
 # Local build and hosting files
 node_modules/
@@ -19,10 +23,10 @@ node_modules/
 # portfolio's source images and unused generated bundles out of Git and Vercel.
 /public/_astro/*
 !/public/_astro/
+!/public/_astro/optimized/
 !/public/_astro/flux-lines/
 !/public/_astro/lanyard/
 !/public/_astro/about-brand-card.svg
-!/public/_astro/about-location.jpg
 !/public/_astro/flux-lines/flux-lines.css
 !/public/_astro/flux-lines/flux-lines.js
 !/public/_astro/lanyard/lanyard.css
@@ -45,6 +49,14 @@ node_modules/
 !/public/_astro/Projects.BL6VtBIf.css
 !/public/_astro/Projects.astro_astro_type_script_index_0_lang.BLxXDHy7.js
 !/public/_astro/swiper.D_CZHqJx.js
+!/public/_astro/optimized/*.avif
+!/public/_astro/optimized/*.webp
+!/public/_astro/optimized/*.jpg
+
+# Reproducible source images and image tooling
+!/assets/source-images/
+!/assets/source-images/*.jpg
+!/scripts/*.mjs
 
 # Operating system files
 .DS_Store

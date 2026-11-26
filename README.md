@@ -1,14 +1,22 @@
 # Mwebesa Brian Portfolio
 
-Static portfolio site for Mwebesa Brian and SaBrian Digital Solutions.
+Static portfolio site for Mwebesa Brian and SaBrian Digital Solutions. The Vercel build creates responsive, content-hashed AVIF, WebP, and JPEG image variants from the source photos.
 
 ## Run locally
 
-Serve the `public` directory with any static web server. The site has no install or build step; its pages, styles, images, and interactive bundles are already in `public`.
+Install the build dependency and generate optimized images:
+
+```bash
+npm ci
+npm run build
+npm test
+```
+
+Then serve the `public` directory with any static web server. Original photos are in `assets/source-images/`; generated responsive versions are in `public/_astro/optimized/`.
 
 ## Deploy to Vercel
 
-Import this repository into Vercel with the project root set to this folder. Leave the build command empty and set the output directory to `public` (also configured in `vercel.json`).
+Import this repository into Vercel with the project root set to this folder. The build command and output directory (`public`) are configured in `vercel.json`.
 
 ## Before publishing
 
