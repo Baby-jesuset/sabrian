@@ -1,0 +1,51 @@
+# Publish only the prepared site and its deployment notes.
+/*
+!/public/
+!/README.md
+!/vercel.json
+!/.gitignore
+
+# Local build and hosting files
+node_modules/
+.vercel/
+.env
+.env.*
+!.env.example
+
+# Leftover source content from the previous portfolio
+/public/_content/
+
+# Only ship the assets referenced by the finished site. This keeps the previous
+# portfolio's source images and unused generated bundles out of Git and Vercel.
+/public/_astro/*
+!/public/_astro/
+!/public/_astro/flux-lines/
+!/public/_astro/lanyard/
+!/public/_astro/about-brand-card.svg
+!/public/_astro/about-location.jpg
+!/public/_astro/flux-lines/flux-lines.css
+!/public/_astro/flux-lines/flux-lines.js
+!/public/_astro/lanyard/lanyard.css
+!/public/_astro/lanyard/lanyard.js
+!/public/_astro/lanyard-back.jpg
+!/public/_astro/lanyard-front.jpg
+!/public/_astro/Layout.DzE6E_VT.css
+!/public/_astro/logo-white.svg
+!/public/_astro/philosophy-card.svg
+!/public/_astro/portrait-brian.jpg
+!/public/_astro/problem-dashboard.jpg
+!/public/_astro/project-bwindi.jpg
+!/public/_astro/project-fb-hardware.jpg
+!/public/_astro/project-junior-ai.jpg
+!/public/_astro/project-mrkt-edge.jpg
+!/public/_astro/project-mrkt-edge-terminal.jpg
+!/public/_astro/project-pearl-bridge.jpg
+!/public/_astro/project-photographer.jpg
+!/public/_astro/project-portfolio.jpg
+!/public/_astro/Projects.BL6VtBIf.css
+!/public/_astro/Projects.astro_astro_type_script_index_0_lang.BLxXDHy7.js
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
